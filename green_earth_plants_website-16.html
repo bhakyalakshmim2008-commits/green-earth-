@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Earth | Plants & Trees</title>
+<style>
+:root{--green:#1f633b;--deep:#123c29;--leaf:#dff0df;--cream:#fbfff8;--gold:#e9b949}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#203329;background:var(--cream);line-height:1.6}
+header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:16px 7%;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #173d2112}
+.logo{font-size:1.35rem;font-weight:800;color:var(--green)}nav a{color:#294b36;text-decoration:none;margin-left:22px;font-weight:600;font-size:.95rem}
+.hero{min-height:570px;padding:90px 8%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#103c2de8,#103c2d70),url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-inner{max-width:700px}.eyebrow{letter-spacing:3px;text-transform:uppercase;color:#d9efb5;font-size:.8rem;font-weight:bold}
+h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.08;margin:14px 0 20px}.hero p{font-size:1.15rem;max-width:590px;color:#f1f7ef}
+.btn{display:inline-block;background:var(--gold);color:#203329;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:30px;margin-top:15px}
+section{padding:76px 8%}.section-head{text-align:center;max-width:720px;margin:0 auto 38px}.section-head h2{font-size:2.25rem;color:var(--deep);margin:0 0 10px}.section-head p{color:#607267}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:white;border-radius:18px;overflow:hidden;box-shadow:0 8px 28px #123c2910}.card img{width:100%;height:210px;object-fit:cover;display:block}.card-content{padding:22px}.card h3{color:var(--green);margin:0 0 8px}.card p{margin:0;color:#607267}
+.facts{background:var(--leaf)}.fact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.fact{background:#fff;padding:25px;border-radius:16px;text-align:center}.fact strong{font-size:2rem;color:var(--green);display:block}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.tips img{width:100%;border-radius:20px;max-height:390px;object-fit:cover}.tips h2{font-size:2.2rem;color:var(--deep);line-height:1.2}.tips li{margin:10px 0}
+.callout{text-align:center;background:var(--deep);color:white}.callout h2{font-size:2.2rem;margin:0 0 10px}.callout p{color:#d7e9dc;max-width:650px;margin:auto}
+footer{padding:25px 8%;background:#0c2d1e;color:#d7e9dc;text-align:center;font-size:.9rem}
+@media(max-width:760px){header{padding:14px 5%;flex-wrap:wrap}nav{width:100%;margin-top:10px}nav a{margin:0 13px 0 0;font-size:.85rem}.hero{min-height:520px;padding:70px 7%}.cards,.fact-grid,.tips{grid-template-columns:1fr}section{padding:58px 7%}.section-head h2{font-size:1.9rem}}
+</style>
+</head>
+<body>
+<header><div class="logo">🌿 Green Earth</div><nav><a href="#about">About</a><a href="#plants">Plants</a><a href="#benefits">Benefits</a><a href="#care">Plant Care</a></nav></header>
+<main>
+<div class="hero"><div class="hero-inner"><div class="eyebrow">Grow green • Live clean</div><h1>Plant a tree.<br>Grow a better future.</h1><p>Plants and trees make our world healthier, cooler and more beautiful. Discover why they matter and how small actions can protect nature.</p><a class="btn" href="#plants">Explore the green world ↓</a></div></div>
+<section id="about"><div class="section-head"><h2>Why is greenery important?</h2><p>Every plant has a role in keeping the environment balanced. From tiny herbs to mighty trees, nature supports life in countless ways.</p></div><div class="cards">
+<article class="card"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80" alt="Sunlight falling on green plants"><div class="card-content"><h3>Cleaner air</h3><p>Plants absorb carbon dioxide and release oxygen as they grow, helping support life on Earth.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80" alt="Tall trees in a forest"><div class="card-content"><h3>Healthy habitats</h3><p>Trees and plants provide food, shelter and nesting places for birds, insects and other wildlife.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=80" alt="Green garden"><div class="card-content"><h3>Cooler surroundings</h3><p>Shade and water released by plants can help cool streets, gardens and outdoor spaces.</p></div></article>
+</div></section>
+<section class="facts" id="plants"><div class="section-head"><h2>Meet the plant world</h2><p>Different plants suit different places. Choose native species whenever possible because they are adapted to local conditions.</p></div><div class="cards">
+<article class="card"><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=900&q=80" alt="Large leafy tree"><div class="card-content"><h3>Shade trees</h3><p>Neem, banyan and native shade trees can create cooler spaces and support local wildlife.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=900&q=80" alt="Potted houseplants"><div class="card-content"><h3>Indoor plants</h3><p>Money plant, areca palm and other suitable houseplants bring greenery into homes.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80" alt="Flowering plants"><div class="card-content"><h3>Flowering plants</h3><p>Hibiscus, jasmine and marigold add colour and can attract helpful pollinators.</p></div></article>
+</div></section>
+<section id="benefits"><div class="section-head"><h2>Small plants, big benefits</h2><p>Protecting green spaces helps people, animals and the climate.</p></div><div class="fact-grid"><div class="fact"><strong>🌬️</strong><h3>Fresh air</h3><p>Plants take in carbon dioxide as part of photosynthesis.</p></div><div class="fact"><strong>🦋</strong><h3>Biodiversity</h3><p>Native plants help feed and shelter pollinators and wildlife.</p></div><div class="fact"><strong>💧</strong><h3>Healthy soil</h3><p>Roots help hold soil in place and reduce erosion.</p></div></div></section>
+<section id="care"><div class="tips"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1000&q=85" alt="Hands caring for a young plant"><div><div class="eyebrow" style="color:#54835e">Grow with care</div><h2>How to care for a plant</h2><ul><li>Choose a plant suited to your sunlight and climate.</li><li>Use a pot or planting area with good drainage.</li><li>Water when the soil needs it; avoid waterlogging.</li><li>Give the plant enough light for its species.</li><li>Protect young plants and check them regularly.</li></ul></div></div></section>
+<section class="callout"><h2>Be a part of the green movement</h2><p>Plant thoughtfully, care for the trees around you, reduce waste and encourage others to protect nature. A greener future begins with everyday actions.</p><a class="btn" href="#about">Learn and take action ↑</a></section>
+</main>
+<footer>© 2026 Green Earth • Protect plants. Protect our planet. 🌱</footer>
+</body></html>
